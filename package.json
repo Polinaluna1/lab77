@@ -1,0 +1,11 @@
+{
+  "name": "pr7",
+  "version": "1.0.0",
+  "description": "Todo RxJS project",
+  "main": "index.js",
+  "scripts": {
+    "start": "serve"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
